@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Azure Text Analytics - Sentiment Analysis Demo
-Author: José Carol Lemus Reyes | Cert: AI-900"""
+Author: José  Lemus  | Cert: AI-900"""
 import os, json
 
 def demo_sentiment():
