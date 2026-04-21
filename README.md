@@ -112,6 +112,6 @@ Skills measured: AI workloads, ML principles, Computer Vision, NLP, Conversation
 
 ## 📝 Author
 
-**José Carol Lemus Reyes**  
+**José  Lemus **  
 Microsoft Certified: Azure AI Fundamentals (AI-900)  
 📧 [GitHub](https://github.com/MisterLemus)
